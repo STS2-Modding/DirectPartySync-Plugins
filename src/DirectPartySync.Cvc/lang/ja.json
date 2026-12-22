@@ -1,0 +1,18 @@
+{
+  "cvc.describe.recorded": "{0} / 要求版 {1} / CVC {2}",
+  "cvc.describe.repaired": "{0} / CVC が補正した版を読み込み中",
+  "cvc.describe.required": "{0} / 要求版 {1} / {2}",
+  "cvc.error.data": "CVC の同期データが不正です。",
+  "cvc.error.format": "CVC 設定形式が不正です。",
+  "cvc.error.tooBig": "CVC 設定が大きすぎます。",
+  "cvc.none": "指定なし",
+  "cvc.reason": "CrossVersionCompat の補正対象をホストに合わせます",
+  "cvc.review": "{0}: CVC {1}",
+  "cvc.review.fault": "補正失敗・要確認",
+  "cvc.review.recorded": "補正記録あり",
+  "cvc.state.fault": "失敗・要確認",
+  "cvc.state.recorded": "補正の記録あり",
+  "cvc.verify.result": "{0}: CVC の補正結果がホストと異なります。",
+  "cvc.verify.targets": "{0}: CVC 補正対象設定が一致しません。",
+  "cvc.writeLabel": "CVC の補正対象"
+}

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\DirectPartySync.Voice\VoicePackAssets.cs" Link="VoicePackAssets.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+{
+  "id": "DirectPartySync.RitsuLib",
+  "name": "Direct Party Sync: RitsuLib",
+  "author": "LoserCorgi",
+  "description": "Puts Direct Party Sync's diagnostics and trusted hosts on RitsuLib's settings screen.",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [{ "id": "DirectPartySync" }]
+}

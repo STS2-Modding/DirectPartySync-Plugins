@@ -1,0 +1,12 @@
+{
+  "id": "DirectPartySync.RelicRewardChoice",
+  "name": "Direct Party Sync: RelicRewardChoice",
+  "author": "LoserCorgi",
+  "description": "Tells Direct Party Sync which RelicRewardChoice settings are game rules the host decides.",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [{ "id": "DirectPartySync" }]
+}

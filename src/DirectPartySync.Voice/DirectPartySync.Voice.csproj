@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="Live" />
+    <Compile Include="..\Shared\Paint.cs" Link="Paint.cs" />
+    <Reference Include="DirectPartySync" HintPath="$(DpsDll)" Private="false" />
+    <Reference Include="sts2" HintPath="$(GameData)\sts2.dll" Private="false" />
+    <Reference Include="GodotSharp" HintPath="$(GameData)\GodotSharp.dll" Private="false" />
+  </ItemGroup>
+</Project>

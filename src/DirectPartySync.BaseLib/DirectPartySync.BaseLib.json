@@ -1,0 +1,12 @@
+{
+  "id": "DirectPartySync.BaseLib",
+  "name": "Direct Party Sync: BaseLib",
+  "author": "LoserCorgi",
+  "description": "Lets Direct Party Sync share the settings of other MODs that BaseLib holds, when a host's definitions say so.",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [{ "id": "DirectPartySync" }]
+}

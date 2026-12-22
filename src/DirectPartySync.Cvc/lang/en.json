@@ -1,0 +1,18 @@
+{
+  "cvc.describe.recorded": "{0} / Requires {1} / CVC: {2}",
+  "cvc.describe.repaired": "{0} / Loading the version corrected by CVC",
+  "cvc.describe.required": "{0} / Requires {1} / {2}",
+  "cvc.error.data": "The CVC sync data is invalid.",
+  "cvc.error.format": "The CVC settings format is invalid.",
+  "cvc.error.tooBig": "The CVC settings are too large.",
+  "cvc.none": "not specified",
+  "cvc.reason": "Match the CrossVersionCompat targets to the host",
+  "cvc.review": "{0}: CVC {1}",
+  "cvc.review.fault": "correction failed, check needed",
+  "cvc.review.recorded": "correction recorded",
+  "cvc.state.fault": "failed, check needed",
+  "cvc.state.recorded": "corrected (recorded)",
+  "cvc.verify.result": "{0}: The CVC result differs from the host.",
+  "cvc.verify.targets": "{0}: The CVC target settings do not match.",
+  "cvc.writeLabel": "CVC compatibility targets"
+}

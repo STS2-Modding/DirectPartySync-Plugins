@@ -1,0 +1,12 @@
+{
+  "id": "DirectPartySync.Voice",
+  "name": "Direct Party Sync: Voice",
+  "author": "LoserCorgi",
+  "description": "Shares VoiceModFramework voice packs through Direct Party Sync.",
+  "version": "1.0.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": [{ "id": "DirectPartySync" }]
+}

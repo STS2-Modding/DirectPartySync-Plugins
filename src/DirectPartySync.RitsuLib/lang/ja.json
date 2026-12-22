@@ -1,0 +1,9 @@
+{
+  "ritsu.diagnose.button": "診断する",
+  "ritsu.diagnose.description": "依存の不足、読み込み順の提案、競合の候補を調べます。",
+  "ritsu.diagnose.label": "MOD の診断",
+  "ritsu.hosts.button": "開く",
+  "ritsu.hosts.description": "確認なしで受け取れるホストを管理します。",
+  "ritsu.hosts.label": "Steam の信頼済みホスト",
+  "ritsu.section": "診断と信頼"
+}

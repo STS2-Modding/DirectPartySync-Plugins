@@ -1,0 +1,8 @@
+{
+  "rrc.impact.elite.count": "Number of relics you can choose after defeating an elite",
+  "rrc.impact.elite.rarity": "How the rarity of an elite's extra relics is decided",
+  "rrc.impact.elite.shared": "Whether all players share the elite relic choices",
+  "rrc.impact.treasure.count": "Number of relics you can choose from a treasure chest",
+  "rrc.impact.treasure.rarity": "How the rarity of a chest's extra relics is decided",
+  "rrc.impact.treasure.shared": "Whether all players share the chest relic choices"
+}

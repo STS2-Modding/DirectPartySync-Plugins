@@ -1,0 +1,8 @@
+{
+  "rrc.impact.elite.count": "精鋭を倒したときに選べる遺物の数",
+  "rrc.impact.elite.rarity": "精鋭の追加の遺物のレア度の決め方",
+  "rrc.impact.elite.shared": "精鋭の遺物の候補を全員で共有するか",
+  "rrc.impact.treasure.count": "宝箱で選べる遺物の数",
+  "rrc.impact.treasure.rarity": "宝箱の追加の遺物のレア度の決め方",
+  "rrc.impact.treasure.shared": "宝箱の遺物の候補を全員で共有するか"
+}

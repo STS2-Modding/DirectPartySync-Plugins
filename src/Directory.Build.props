@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Sts2Path Condition="'$(Sts2Path)' == ''">$([MSBuild]::ValueOrDefault('$(STS2_PATH)', 'C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2'))</Sts2Path>
+    <GameData>$(Sts2Path)\data_sts2_windows_x86_64</GameData>
+    <!-- The built core; the plugin only sees its public Contracts. -->
+    <DpsDll Condition="'$(DpsDll)' == ''">$(DPS_DLL)</DpsDll>
+  </PropertyGroup>
+  <!-- A plugin with a lang folder gets its texts embedded (lang/<tag>.json as lang.<tag>.json) and the shared loader. -->
+  <ItemGroup Condition="Exists('$(MSBuildProjectDirectory)\lang') And '$(MSBuildProjectName)' != 'Shared'">
+    <EmbeddedResource Include="lang\*.json" LogicalName="lang.%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)Shared\Translations.cs" Link="Translations.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Shared\Tr.cs" Link="Tr.cs" />
+  </ItemGroup>
+  <Target Name="NeedDpsDll" BeforeTargets="ResolveAssemblyReferences" Condition="'$(DpsDll)' == '' And '$(MSBuildProjectName)' != 'Shared'">
+    <Error Text="Set DPS_DLL (or -p:DpsDll=) to the built DirectPartySync.dll." />
+  </Target>
+</Project>

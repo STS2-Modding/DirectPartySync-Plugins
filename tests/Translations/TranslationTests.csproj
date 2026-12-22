@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Shared\Translations.cs" Link="Translations.cs" />
+    <!-- A made-up set of languages, embedded the way the plugins embed theirs, to test discovery. -->
+    <EmbeddedResource Include="fixture\*.json" LogicalName="lang.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

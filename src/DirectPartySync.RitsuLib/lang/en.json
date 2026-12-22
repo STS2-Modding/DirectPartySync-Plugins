@@ -1,0 +1,9 @@
+{
+  "ritsu.diagnose.button": "Diagnose",
+  "ritsu.diagnose.description": "Checks for missing dependencies, suggests a load order and finds possible conflicts.",
+  "ritsu.diagnose.label": "Mod diagnostics",
+  "ritsu.hosts.button": "Open",
+  "ritsu.hosts.description": "Manage the hosts you accept from without asking.",
+  "ritsu.hosts.label": "Trusted Steam hosts",
+  "ritsu.section": "Diagnostics and trust"
+}
